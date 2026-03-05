@@ -6,7 +6,7 @@ namespace CalcMedia
     {
         static void Main(string[] args)
         {
-            double t1, t2, t3, v1, v2, v3;
+            double t1, t2, t3, v1, v2, v3, minimo;
             double media = 0;
 
             Console.WriteLine("Calculadora de média: ");
@@ -14,6 +14,8 @@ namespace CalcMedia
             int r1 = int.Parse(Console.ReadLine());
             Console.WriteLine("A matéria conta com duas ou três provas? \n[1] Duas \n[2] Três");
             int r2 = int.Parse(Console.ReadLine());
+            Console.WriteLine("Digite a média mínima para passar: ");
+            minimo = double.Parse(Console.ReadLine());
 
             if (r1 == 1)
             {
@@ -75,8 +77,13 @@ namespace CalcMedia
                 }
             }
 
-            Console.WriteLine($"Sua média é: {media}");
-
+            if (media>=minimo) {
+                Console.WriteLine($"Sua média é {media} e você foi aprovado(a)!");
+            }
+            else
+            {
+                Console.WriteLine($"Sua média é {media} e você foi reprovado(a).");
+            }
         }
     }
 }

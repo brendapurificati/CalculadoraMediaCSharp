@@ -5,7 +5,7 @@ Este é um projeto simples desenvolvido em **C#** para testar conhecimentos bás
 ## Funcionalidades
 * Recebe notas informadas pelo usuário no console.
 * Calcula a média aritmética das notas.
-* Exibe a média no final.
+* Exibe a média no final e diz a situação (aprovado ou reprovado) baseado na média mínima que o usuário coloca.
 
 ## Tecnologias Utilizadas
 * **Linguagem:** C#
