@@ -1,0 +1,17 @@
+[Bb]in/
+[Ob]j/
+
+*.log
+*.swp
+.net/
+
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+.DS_Store
+Thumbs.db
+
+obj/
